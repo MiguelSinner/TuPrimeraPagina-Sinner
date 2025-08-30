@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<h1>Jugadores</h1>
+<ul>{% for j in jugadores %}<li>{{ j.user.username }} - {{ j.categoria }}</li>{% endfor %}</ul>
+{% endblock %}
